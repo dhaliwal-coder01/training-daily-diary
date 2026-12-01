@@ -407,3 +407,6 @@ I also reviewed the project files and prepared a summary of the tools and techno
 During this training, I studied the fundamentals of cybersecurity, networking, Linux, Windows security, OSINT, ethical hacking, web security, digital forensics, network monitoring, and Python programming. I also applied these concepts to the development of my Home SOC Lab project.
 
 The project helped me understand the basic working of a Security Operations Centre and the importance of monitoring network activities, identifying suspicious behaviour, generating alerts, and maintaining security logs. This training improved my theoretical knowledge as well as my practical understanding of cybersecurity tools and technologies.
+GIT_AUTHOR_DATE="2026-07-01 12:00:00" \
+GIT_COMMITTER_DATE="2026-07-01 12:00:00" \
+git commit -m "Your commit message"
